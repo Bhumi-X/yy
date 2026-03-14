@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRIME AVIRA - Premium Access</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Poppins:wght@400;600&display=swap');
+
+        body {
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: radial-gradient(circle, #1a0b2e, #050505);
+            font-family: 'Poppins', sans-serif;
+            color: white;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 30px;
+            text-align: center;
+            width: 330px;
+            box-shadow: 0 0 30px rgba(255, 0, 77, 0.2);
+        }
+
+        h1 { 
+            font-family: 'Orbitron', sans-serif;
+            font-size: 32px; 
+            margin: 10px 0; 
+            text-shadow: 0 0 15px #ff004d;
+            color: #ff004d;
+        }
+        
+        .stats {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            border-radius: 20px;
+            margin: 20px 0;
+            border-left: 5px solid #ff004d;
+            text-align: left;
+        }
+
+        #timer {
+            font-size: 20px;
+            font-weight: bold;
+            color: #ffcc00;
+            margin-bottom: 15px;
+        }
+
+        .join-btn {
+            display: block;
+            background: linear-gradient(90deg, #ff004d, #d60040);
+            color: white;
+            padding: 18px;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 18px;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 10px #ff004d; }
+            50% { transform: scale(1.05); box-shadow: 0 0 20px #ff004d; }
+            100% { transform: scale(1); box-shadow: 0 0 10px #ff004d; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🔥 PRIME AVIRA 🔥</h1>
+        <p>🚀 Cricket Ke Asman Ko Chhoo Lo! 🚀</p>
+
+        <div id="timer">Free Joining Ends In: 01:00</div>
+
+        <div class="stats">
+            <p>🏆 52/54 IPL Match Wins ✅</p>
+            <p>🏆 28/30 T20 Match Wins ✅</p>
+            <p>🏆 38/40 ICC Match Wins ✅</p>
+        </div>
+
+        <a href="https://t.me/+i5OKCmuxff1IOWNI" class="join-btn">JOIN NOW FOR FREE</a>
+    </div>
+
+    <script>
+        let time = 60;
+        const timerDisplay = document.getElementById('timer');
+        const countdown = setInterval(() => {
+            time--;
+            let mins = Math.floor(time / 60);
+            let secs = time % 60;
+            timerDisplay.innerHTML = Free Joining Ends In: ${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')};
+            if (time <= 0) clearInterval(countdown);
+        }, 1000);
+    </script>
+</body>
+</html>
